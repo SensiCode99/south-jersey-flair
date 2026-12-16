@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="400" viewBox="0 0 1280 400" role="img" aria-label="South Jersey Flair">
+<defs><linearGradient id="banner-bg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#151b2c"/><stop offset="1" stop-color="#0b0f17"/></linearGradient><linearGradient id="banner-fade" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#0b0f17"/><stop offset="1" stop-color="#0b0f17" stop-opacity="0"/></linearGradient></defs>
+<rect width="1280" height="400" fill="url(#banner-bg)"/>
+<svg x="672" y="0" width="608" height="400" viewBox="0 0 340 230" preserveAspectRatio="xMidYMid slice">
+<defs>
+<linearGradient id="sjf-sky" x2="0" y2="1"><stop offset="0" stop-color="#3b1663"/><stop offset=".48" stop-color="#a51c6e"/><stop offset=".78" stop-color="#ff7b3d"/><stop offset="1" stop-color="#ffc94d"/></linearGradient>
+<linearGradient id="sjf-sea" x2="0" y2="1"><stop offset="0" stop-color="#ff9a5c"/><stop offset=".25" stop-color="#7b3f8c"/><stop offset="1" stop-color="#173f6e"/></linearGradient>
+<linearGradient id="sjf-card" x2="0" y2="1"><stop offset="0" stop-color="#fff8e6"/><stop offset="1" stop-color="#ffd9a8"/></linearGradient>
+<radialGradient id="sjf-sun"><stop offset="0" stop-color="#fff3a8"/><stop offset=".7" stop-color="#ffd23f"/><stop offset="1" stop-color="#ff9a3d"/></radialGradient>
+<rect id="sjf-c" x="-33" y="-45" width="66" height="90" rx="11" fill="url(#sjf-card)"/>
+<rect id="sjf-i" x="-27" y="-39" width="54" height="62" rx="8"/>
+<g id="sjf-b"><path d="M-10 34V0q0-6 6-7V-22h8v15q6 1 6 7v34q0 5-5 5H-5q-5 0-5-5Z"/><rect x="-5" y="-28" width="10" height="7" rx="2" fill="#ffd23f"/><rect x="-7" y="8" width="14" height="15" rx="2" fill="#fff3df"/><circle cy="15" r="4.5" fill="#ff7b3d" stroke-width="2"/></g>
+<path id="sjf-a" d="M-10-4h9v-6l11 10-11 10v-6h-9Z"/>
+</defs>
+<rect width="340" height="150" fill="url(#sjf-sky)"/><circle cx="170" cy="142" r="52" fill="url(#sjf-sun)"/>
+<path d="M20 26h56M258 18h68" stroke="#5b2166" stroke-width="14" stroke-linecap="round"/>
+<rect y="146" width="340" height="34" fill="url(#sjf-sea)"/><path d="M150 148h40l10 30h-60Z" fill="#ffd23f" opacity=".55"/>
+<path d="M12 158q12-7 24 0t24 0M84 170q12-7 24 0t24 0M224 160q12-7 24 0t24 0" fill="none" stroke="#ffe3a3" stroke-width="3.5" stroke-linecap="round"/>
+<path d="M-4 34Q85 62 170 44q85 18 174-14" fill="none" stroke="#2a0f45" stroke-width="3.5"/>
+<path d="M34 46Q100 60 170 45q70 15 136-3" fill="none" stroke="#ffd23f" stroke-width="11" stroke-linecap="round" stroke-dasharray="0.1 45"/>
+<g stroke="#24103d" stroke-linejoin="round" stroke-linecap="round">
+<g fill="#ffd23f" opacity=".45" stroke="none"><rect x="8" y="50" width="76" height="100" rx="14"/><rect x="88" y="42" width="76" height="100" rx="14"/><rect x="248" y="50" width="76" height="100" rx="14"/></g>
+<rect x="166" y="30" width="82" height="108" rx="16" fill="#7ee8fa" stroke="none"/>
+<g transform="translate(46 100) rotate(-4)" stroke-width="4.5"><use href="#sjf-c"/><use href="#sjf-i" fill="#123a63" stroke-width="3"/>
+<path d="M-20 12q-2-34 22-42 20-6 20 14" fill="none" stroke="#7ee8fa" stroke-width="4" stroke-dasharray="2 8"/>
+<use href="#sjf-b" transform="translate(1 -8) rotate(-42)" fill="#12b5a5" stroke-width="3.5"/>
+<path d="M0 35h.1" stroke="#c2184e" stroke-width="11"/></g>
+<g transform="translate(126 92) rotate(3)" stroke-width="4.5"><use href="#sjf-c"/><use href="#sjf-i" fill="#5b1160" stroke-width="3"/>
+<path d="M-20 14q2-36 26-42 18-4 18 16" fill="none" stroke="#ffd23f" stroke-width="4" stroke-dasharray="2 8"/>
+<g transform="translate(0 -8) rotate(26)" stroke-width="3.5"><path d="M-15-18h30l-5 38H-10Z" fill="#d7e2ee"/><ellipse cy="-18" rx="15" ry="5" fill="#8fa3b8" stroke-width="3"/><path d="M-7-11l3 25" stroke="#fff" stroke-width="6"/><path d="M8-11l-2 25" stroke="#93a8bd" stroke-width="4"/></g>
+<path d="M-9 35h.1M9 35h.1" stroke="#c2184e" stroke-width="11"/></g>
+<g transform="translate(207 84)" stroke-width="5"><use href="#sjf-c" transform="scale(1.03 1.05)"/><use href="#sjf-i" fill="#0b5e6e" stroke-width="3" transform="scale(1.04 1.06)"/>
+<use href="#sjf-b" transform="translate(-11 -20) rotate(128) scale(.92)" fill="#ffcf3f" stroke-width="3.5"/>
+<path d="M5-18q6 12 4 20" fill="none" stroke="#ffd23f" stroke-width="5"/>
+<path d="M-3 2h31l-4 22H1Z" fill="#ff7b3d" stroke-width="3.5"/>
+<path d="M-18 37h.1M0 37h.1M18 37h.1" stroke="#12a5a0" stroke-width="11"/></g>
+<g transform="translate(286 100) rotate(4)" stroke-width="4.5"><use href="#sjf-c"/><use href="#sjf-i" fill="#7c2434" stroke-width="3"/>
+<path d="M-14-12h30l-4 32H-10Z" fill="#ef3e7b" stroke-width="3.5"/><path d="M-14-12h30l-1 8h-28Z" fill="#fff" opacity=".7" stroke="none"/>
+<circle cx="-12" cy="-16" r="13" fill="#ff9f2e" stroke-width="3.5"/><path d="M-12-26v20M-22-16h20M-19-23l14 14M-5-23l-14 14" stroke="#ffe3a3" stroke-width="2.5"/>
+<circle cx="14" cy="-20" r="8" fill="#c9184a" stroke-width="3"/><path d="M14-27q8-11 15-8" fill="none" stroke="#2f9e4f" stroke-width="3.5"/>
+<path d="M6-12q-4-14-14-16 2 14 14 16" fill="#2f9e4f" stroke-width="2.5"/>
+<path d="M-24 35h.1M-8 35h.1M8 35h.1M24 35h.1" stroke="#c2184e" stroke-width="10"/></g>
+<g fill="#ffd23f" stroke-width="3"><use href="#sjf-a" transform="translate(86 96)"/><use href="#sjf-a" transform="translate(166 88)"/><use href="#sjf-a" transform="translate(248 96)"/></g>
+</g>
+<g stroke="#24103d" stroke-width="4">
+<rect y="182" width="340" height="48" fill="#8a4a20"/><rect x="-4" y="176" width="348" height="12" fill="#c97c35"/>
+<path d="M0 198h340M0 214h340M46 188v42M236 188v42M296 188v42" stroke="#5d2d17"/>
+</g>
+<g stroke="#24103d" stroke-width="4" stroke-linejoin="round">
+<rect x="14" y="186" width="92" height="44" rx="5" fill="#6d3418"/><rect x="8" y="178" width="104" height="13" rx="6" fill="#f2a84e"/>
+<path d="M36 198v32M86 198v32" stroke="#3f1c0a"/>
+<path d="M28 180v-26q0-5 5-6v-10h6v10q5 1 5 6v26Z" fill="#12b5a5" stroke-width="3.5"/>
+<path d="M84 160h18l-3 20H87Z" fill="#ef3e7b" stroke-width="3.5"/><circle cx="86" cy="157" r="7" fill="#ff9f2e" stroke-width="3"/>
+</g>
+<g stroke="#24103d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M150 230l6-42q3-16 24-18 22 2 25 20l5 40Z" fill="#fff3df"/>
+<path d="M156 230l6-52 18 20v32ZM205 230l-6-52-18 20v32Z" fill="#d63a4e"/>
+<path d="M172 173h17l-9 13Z" fill="#123a63"/>
+<path d="M200 180q26-14 28-38l-20-6q-4 22-18 32Z" fill="#fff3df"/>
+<circle cx="218" cy="138" r="10" fill="#f2b183"/><path d="M214 130l-6-18" stroke="#f2b183" stroke-width="7"/>
+<path d="M160 182q-28-4-40 12l14 14q12-10 28-8Z" fill="#fff3df"/><circle cx="126" cy="200" r="10" fill="#f2b183"/>
+<use href="#sjf-b" transform="translate(112 178) rotate(-52) scale(.9)" fill="#3a86d6" stroke-width="3.5"/>
+<path d="M88 196q-2-28 20-38" fill="none" stroke="#7ee8fa" stroke-dasharray="2 8"/>
+<circle cx="180" cy="150" r="24" fill="#f2b183"/>
+<path d="M156 146q-2-26 27-25 24 1 21 27-7-17-24-15-17-2-24 13Z" fill="#2b170f"/>
+<path d="M161 161q6 17 19 17t20-17q-8 7-20 6-12 1-19-6Z" fill="#2b170f"/>
+<circle cx="171" cy="147" r="3" fill="#24103d" stroke="none"/><circle cx="190" cy="147" r="3" fill="#24103d" stroke="none"/>
+<path d="M174 160q6 5 13 0" fill="none" stroke="#7c3b24" stroke-width="3"/>
+</g>
+<g stroke="#24103d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+<path d="M292 230l8-62" stroke="#5d2d17" stroke-width="6"/>
+<path d="M244 178q8-36 56-38 38 2 42 32-16-10-28 0-12-12-24 0-12-12-24 0-12-8-22 6Z" fill="#12b5a5"/>
+</g>
+</svg>
+<rect x="620" width="150" height="400" fill="url(#banner-fade)"/>
+<rect x="64" y="58" width="46" height="6" rx="3" fill="#ff9e64"/>
+<text x="64" y="96" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="19" font-weight="700" letter-spacing="5" fill="#ff9e64">SENSICODE99 GAMES</text>
+<text x="64" y="172" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="800" fill="#f4f6fb" letter-spacing="-1">South Jersey</text><text x="64" y="246" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="72" font-weight="800" fill="#f4f6fb" letter-spacing="-1">Flair</text>
+<text x="64" y="322" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="24" fill="#9fb0c7">Watch it. Memorize it. Repeat it.</text>
+<text x="64" y="362" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="15" font-weight="600" letter-spacing="1.5" fill="#5f7089">FREE IN YOUR BROWSER · MOBILE READY · OPEN SOURCE</text>
+</svg>
