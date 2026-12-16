@@ -1,3 +1,7 @@
+![South Jersey Flair](assets/banner.svg)
+
+**▶ [Play free](https://games.sensicode99.com/south-jersey-flair/)** · 📱 Mobile ready · [All SensiCode99 games](https://games.sensicode99.com)
+
 # 🍾 South Jersey Flair
 
 A memory flair-bartending game from the Jersey Shore. The bartender performs
